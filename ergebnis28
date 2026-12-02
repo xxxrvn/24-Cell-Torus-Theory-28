@@ -1,0 +1,58 @@
+==============================================================================================
+ SO(10) x 2T ORBIFOLD AUDIT — v28.0 (Immutable Frozen-Dataclass & Native 14D P_sym Architecture)
+==============================================================================================
+Hurwitz Basis: Z_D4=282.843, tau=2.37590, L_T=1.5605e-33 m, E_T=1.2645e+17 GeV, v_H,geom=246.97 GeV
+Exported RFC-4180 Catalog: '24cell_alle_teilchen_v28_0.csv' (552 species, 12 columns)
+
+--- SUITE 1: HURWITZ 24-CELL, GL(4,Z) CRYSTALLOGRAPHY & TOPOLOGICAL MODULUS ---
+[PASS] 24-cell (V=24, E=96, F=96) & shell partition 1+8+6+8+1=24            | V=24, E=96, F=96, Shells={0: 1, 1: 8, 2: 6, 3: 8, 4: 1}
+[PASS] Hurwitz ring closure: integer traces {-4..+4} & Lefschetz min det(I-L_g)=1 | Tr in {-4,-2,0,2,4}, det(I-L_g) in {1,4,9,16} -> unique global y=0
+[PASS] Z_D4=200*sqrt(2), Hopf Re(Om_24)=-2/pi, 2O b-tau angle & m_tau^topo  | tau=2.37590, AlgErr=1.1e-16, m_tau^topo=1776.955 MeV (0.28s)
+[PASS] 8D Planck M_8 > E_T, Species-Scale > E_T & 4-form rho_Lambda         | E_T=1.265e+17 < M_8=3.416e+17 < Lambda_sp=3.762e+17 GeV
+
+--- SUITE 2: NATIVE 14D P_SYM COORDINATES, AUTONNE-TAKAGI & STRONG-CP EDM ---
+[PASS] Rank-14 2O projector P_sym (||P^2-P|| < 1e-15) & zero subspace leak  | rank=14, ||P^2-P||=3.8e-16, leak=1.4e-16
+[PASS] Scale-invariant Autonne-Takagi ([1,3,4], 1e-16 Weinberg, 3-fold deg) & m_bb | SPD=9.8e-17, 1e-16=4.2e-16, Deg3=4.2e-16, m_bb=1.280 meV
+[PASS] Canonical 14D fit (< 1.5s across 19 quark + lepton + eta_B observables) | chi^2_19=2.64, MaxPull=1.11s, d_CP=+63.98 deg
+[PASS] Analytic Strong-CP phase lock (arg det === 0) & stack-invariant |d_n| | arg_det=1.7e-16 rad, |d_n|=2.9253e-32 e*cm << 1.8e-26
+
+--- SUITE 3: PDG-2026 MASSES, 3-LOOP QCD, JUNO-2026 & DESI-DR2 BENCHMARKS ---
+[PASS] 3-Loop RunDec m_b(m_b) vs PDG-2026 lattice (4.186+-0.006 GeV) < 0.5s | m_b(2L)=4.1680 -> m_b(3L)=4.1860 GeV (0.01s_lat)
+[PASS] Sub-ppm CODATA charged-lepton accuracy (e, mu, tau < 1 ppm)          | dm_e/m_e=4.3e-16, dm_mu/m_mu=1.3e-16, dm_tau/m_tau=0.0e+00
+[PASS] JUNO-2026 s12^2 (< 0.5s), DESI-DR2 Sum m_nu & Planck-PR4 Omega_DM/Omega_b | JUNO s12^2 pull=0.32s, Sum_mnu=61.64 meV, PR4=0.72s
+[PASS] Parameter-free UV->IR EW bosons & Higgs vs PDG-2026 (< 0.5%)         | dm_W=-0.066%, dM_Z=-0.107%, ds^2_OS=-0.285%, m_H=125.247 GeV
+
+--- SUITE 4: SO(12) GHU, DYNAMIC HIGGS WIDTH, PROTON DECAY & cLFV ---
+[PASS] Orbifold D-T splitting (n_D=4, n_T=0) & Barbieri-Giudice Delta_BG < 1 | n_D=4, n_T=0, Delta_BG=0.2957
+[PASS] Dynamic 7-channel Higgs width Gamma_H(125.247 GeV) & sum(BR) = 100%  | Gamma_H=4.137 MeV (HXSWG ref 4.134 MeV, diff 0.05%)
+[PASS] Unified 8-channel proton decay: tau_p,tot < tau/BR(e+pi0) >> Hyper-K | tau_tot=2.95e+39 yr < tau(e+pi0)=6.74e+39 yr
+[PASS] cLFV null tests: MEG-II, SINDRUM-II (< 7e-13) & projected Mu2e (< 8e-17) | BR(mu->eg)=9.28e-46, CR(mu-Al)=1.65e-46
+
+--- SUITE 5: SHADOW SU(3)'_c, HURWITZ V'_{B-L} SPLITTING, SIDM & COSMOLOGY ---
+[PASS] Hurwitz Delta_chi Stueckelberg law for V'_{B-L} across Shells 1..4   | V'_BL = (1.3382 MeV, 132.74, 230.76, 328.77 eV)
+[PASS] Velocity-dependent neutral SIDM (dwarfs ~2.3 cm^2/g, clusters < 0.10) | eff(30 km/s)=2.317, eff(3000 km/s)=0.0202 cm^2/g
+[PASS] Defect-free reheating M_R1 < T_RH < M_LR & reconciled dN_eff (+0.00687) | T_RH=2.01e+10 GeV, dN_eff=0.00486 -> 0.00687
+[PASS] Sub-solar Fermi-ball PBH chirp mass & LVK O4 merger rate (< 249)     | M_FB=0.469 M_sun, M_chirp=0.408 M_sun, Rate=28.81
+
+--- SUITE 6: GHOST-FREE T_24 MULTI-GRAVITY & UNIVERSAL L_core===L_T BH CORE ---
+[PASS] Acyclic spanning tree T_24 (b_1 = 0) & 117 ghost-free spin-2 DOFs    | E_grav=23, b_1=0, DOF_phys=117 (0 BD ghosts)
+[PASS] Single universal curvature law L_core===L_T: K(0)=24/L_T^4 (0.0 drift) | K(0)=4.0472e+132 m^-4 (6.1362e+69 GeV^4), Drift=0.0e+00
+[PASS] Core regularization K(0.1 r_tr) << K_Schw & horizon recovery K(r_s)=12/r_s^4 | K_reg/K_Schw=1.99e-06, K(r_s)-Err=1.2e-16
+[PASS] 30 M_sun ringdown echo delay dt_echo = 0.051 s (LIGO O5 / ET window) | r_tr=5.998e-21 m, dt_echo=0.0514 s
+
+--- SUITE 7: 552-SPECIES CATALOG, PEV..GEV DYNAMIC RANGE & RFC-4180 CSV IO ---
+[PASS] 552 unique species (526 massive + 26 massless), BR=100% & Gamma/M < 0.05 | 526 massive + 26 massless = 552, Max Gamma/M=0.0402
+[PASS] Zero display underflow across 29 decades (801.4 peV .. 1.26e+17 GeV) | min_mass=801.30 peV ('801.30 peV')
+[PASS] On-disk RFC-4180 CSV integrity: Header=12, Widths={12: 552}, 207 quoted rows | Header=12, Widths={12: 552}, QuotedCommaRows=207
+[PASS] Unsuppressed OSError + stderr reporting on unwritable/directory target | OSErrorRaised=True, StderrLogged=True
+
+--- SUITE 8: FROZEN-DATACLASS IMMUTABILITY & PERMUTATION-ORDER INVARIANCE ---
+[PASS] Top-level & nested @dataclass(frozen=True) reject attribute mutation | TopFrozen=True, NestedFrozen=True
+[PASS] Read-only NumPy buffers (`writeable=False`) reject in-place array mutation | theta_14.flags.writeable=False
+[PASS] Exact forward vs. reverse suite execution-order invariance           | Forward === Reverse across all 7 physics suites (True)
+[PASS] Zero mutable global dict state: 1 canonical model -> all observables | 100% pure functional read-only audit pipeline
+
+==============================================================================================
+ OVERALL RESULT: 8/8 SUITES & 32/32 CHECKS PASSED (NATIVE 14D P_sym, 552 SPECIES, IMMUTABLE).
+==============================================================================================
+EXIT_CODE=0
