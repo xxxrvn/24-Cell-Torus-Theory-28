@@ -60,10 +60,28 @@ The framework exposes sharp near-term observational tests without free tuning le
 
 ```text
 .
-├── README.md                                 # Project overview, architecture, and CLI guide
+├── readme.md                                 # Project overview, architecture, and CLI guide
 ├── so10_2T_core_v28.py                       # Immutable physics engine (@dataclass(frozen=True))
 ├── so10_2T_audit_v28.py                      # Read-only, order-invariant 8-suite CLI audit harness
 ├── 24cell_alle_teilchen_v28_0.csv            # Generated 552-species RFC-4180 particle catalog
 ├── so10_2T_orbifold_v28_0_manuscript.pdf     # Complete Edition v28.0 technical research paper
-└── archive/                                  # Historical single-file audit trail
-    └── so10_2T_master_v27_6_FULL_PRECISION.py  # Legacy 65-module procedural verification record
+├── ergebnis28.txt                            # Output of so10_2T_audit_v28.py
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
